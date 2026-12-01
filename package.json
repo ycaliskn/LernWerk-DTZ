@@ -18,7 +18,7 @@
     "build:web": "esbuild app/app.js --bundle --format=esm --target=es2022 --outfile=app/dist/app.js"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.6.2",
+    "@capacitor/cli": "8.6.3",
     "esbuild": "^0.25.5"
   },
   "dependencies": {
